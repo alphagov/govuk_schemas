@@ -1,4 +1,4 @@
-# GOV.UK Schemas
+# GOV.UK Schemas fork
 
 Gem to work with the [schemas in publishing api](https://github.com/alphagov/publishing-api/tree/main/content_schemas).
 
